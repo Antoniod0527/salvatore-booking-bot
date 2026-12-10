@@ -1,0 +1,10 @@
+node_modules/
+build/
+.env
+*.log
+.DS_Store
+
+# google oauth files, never commit these
+credentials.json
+tokens.json
+client_secret*.json
